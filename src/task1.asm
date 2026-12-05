@@ -1,7 +1,7 @@
 %include "asm_io.inc"
 segment .data
     integer1 dd 15 ; first int
-    integer2 dd 6 ; second int#
+    integer2 dd 6 ; second int
 segment .bss
     result resd 1 ; result
 segment .text
